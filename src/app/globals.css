@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-white text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100; }
+.card { @apply rounded-2xl bg-white p-6 shadow-soft dark:bg-slate-900; }
+.btn-primary { @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-brand-500 to-teal-500 px-5 py-3 font-semibold text-white shadow-soft transition hover:opacity-90 disabled:opacity-50; }
